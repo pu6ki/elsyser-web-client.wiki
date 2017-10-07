@@ -17,3 +17,5 @@ Teachers can mark student's homework submission as checked by clicking the tick 
 ![Submission Image](https://image.ibb.co/k94T3w/Submission_Page.png)
 
 On the student's profile the submission is also marked as checked and it can't be edited anymore.
+
+![Checked Homework](https://image.ibb.co/dsR5Yw/Checked_Submission.png)
